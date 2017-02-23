@@ -1,4 +1,4 @@
-# BoughQL.js
+# TravelQL.js
 
 > ### Proposal
 > 
