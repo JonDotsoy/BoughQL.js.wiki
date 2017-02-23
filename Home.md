@@ -3,9 +3,9 @@
 > ### Proposal
 > 
 > ```javascript
-> const B = require('boughql')
+> const { T } = require('travelql')
 > 
-> const myPath = B('param')('param2')
+> const myPath = T('param')('param2')
 > 
 > myPath._ // => [ 'param', 'param2' ]
 > ```
